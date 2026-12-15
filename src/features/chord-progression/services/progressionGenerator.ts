@@ -1,7 +1,6 @@
 import {
   noteToSemitone,
-  semitoneToNote,
-  notePreferFlat,
+  spellDegree,
   getChordNotes,
   DEGREE_SEMITONE,
   MODAL_QUALITY_MAPS,
@@ -20,15 +19,11 @@ import { applyTransforms, TRANSFORM_TECHNIQUE_IDS } from './transformEngine';
 // ─── Resolution ──────────────────────────────────────────────────────────────
 
 function resolveDegree(key: string, degree: string, qualityKey: string, mode: KeyMode = 'major'): { root: string; quality: string; symbol: string; notes: string[] } {
-  const keySemitone = noteToSemitone(key);
-  const degreeSemitones = DEGREE_SEMITONE[degree];
-  if (degreeSemitones === undefined) {
+  if (DEGREE_SEMITONE[degree] === undefined) {
     return { root: key, quality: 'maj7', symbol: `${key}maj7`, notes: [] };
   }
 
-  const resolvedSemitone = (keySemitone + degreeSemitones + 12) % 12;
-  const preferFlat = notePreferFlat(key) || [1, 3, 6, 8, 10].includes(resolvedSemitone);
-  const root = semitoneToNote(resolvedSemitone, preferFlat);
+  const root = spellDegree(key, degree);
 
   // Resolve 'diatonic' quality using the correct modal quality map
   let quality = qualityKey;
@@ -47,7 +42,7 @@ function resolveDegree(key: string, degree: string, qualityKey: string, mode: Ke
   return { root, quality, symbol, notes };
 }
 
-function resolveChord(key: string, chord: ProgressionChord, mode: KeyMode = 'major'): ResolvedChord {
+export function resolveChord(key: string, chord: ProgressionChord, mode: KeyMode = 'major'): ResolvedChord {
   const { root, quality, symbol, notes } = resolveDegree(key, chord.degree, chord.quality, mode);
   return {
     degree: chord.degree,

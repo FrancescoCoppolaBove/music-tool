@@ -1,7 +1,6 @@
 import {
   noteToSemitone,
-  semitoneToNote,
-  notePreferFlat,
+  spellInKey,
   getChordNotes,
 } from '@shared/utils/musicTheory';
 import type { ResolvedChord, Technique, KeyMode } from '../types/progression.types';
@@ -26,11 +25,10 @@ export interface KeyContext {
   key: string;
   mode: KeyMode;
   keySemitone: number;
-  preferFlat: boolean;
 }
 
 export function contextFor(key: string, mode: KeyMode): KeyContext {
-  return { key, mode, keySemitone: noteToSemitone(key), preferFlat: notePreferFlat(key) };
+  return { key, mode, keySemitone: noteToSemitone(key) };
 }
 
 export const MAJOR_Q = ['maj', 'maj7', 'maj9', '6', '6/9', 'maj7#11', 'maj9#11', 'add9', 'maj11', 'maj13'];
@@ -43,9 +41,7 @@ export function makeChord(
   ctx: KeyContext,
   extra: Partial<ResolvedChord> = {},
 ): ResolvedChord {
-  const sem = ((semitone % 12) + 12) % 12;
-  const preferFlat = ctx.preferFlat || [1, 3, 6, 8, 10].includes(sem);
-  const root = semitoneToNote(sem, preferFlat);
+  const root = spellInKey(ctx.key, semitone);
   const suffix = quality === 'maj' ? '' : quality;
   return {
     degree: '',
@@ -474,8 +470,8 @@ const floatChord: Transform = {
     const orig = chords[idx];
     const bassSem = (noteToSemitone(orig.root) + 12) % 12;
     const upperSem = (bassSem + 10) % 12;
-    const bass = semitoneToNote(bassSem, ctx.preferFlat || [1, 3, 6, 8, 10].includes(bassSem));
-    const upper = semitoneToNote(upperSem, ctx.preferFlat || [1, 3, 6, 8, 10].includes(upperSem));
+    const bass = spellInKey(ctx.key, bassSem);
+    const upper = spellInKey(ctx.key, upperSem);
     const sub: ResolvedChord = {
       degree: orig.degree,
       symbol: `${upper}maj7/${bass}`,
@@ -524,6 +520,7 @@ export interface EngineOptions {
   spice: number;          // 0–3
   allowed: Technique[];   // vuoto = tutte
   seed: number;
+  keepLength?: boolean;   // solo sostituzioni/decorazioni: il numero di accordi non cambia
 }
 
 export interface EngineResult {
@@ -544,7 +541,9 @@ export function applyTransforms(
   const budget = opts.spice === 1 ? 1
     : opts.spice === 2 ? 2 + Math.round(rng())
     : Math.ceil(base.length / 2);
-  const pool = TRANSFORMS.filter(t => opts.allowed.length === 0 || opts.allowed.includes(t.id));
+  const pool = TRANSFORMS.filter(t =>
+    (opts.allowed.length === 0 || opts.allowed.includes(t.id))
+    && !(opts.keepLength && t.kind === 'insertion'));
   let chords = base.map(c => ({ ...c }));
   const applied: EngineResult['applied'] = [];
   let attempts = 0;

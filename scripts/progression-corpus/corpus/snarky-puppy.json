@@ -1,0 +1,65 @@
+{
+  "style": "fusion",
+  "source": "Snarky Puppy Official Songbooks (Keyboard parts), verified bar by bar against the pages",
+  "notes": "Sections in written order, repeats written once, consecutive identical chords merged. 'loop' = vamp that returns to its first chord. Solo sections over a bass ostinato with sparse chord hints are left out. Tonal centers annotated by hand.",
+  "songs": [
+    {
+      "title": "Lingus",
+      "composer": "Michael League",
+      "album": "We Like It Here (2014)",
+      "sections": [
+        { "label": "A", "center": "E", "mode": "minor", "loop": true, "chords": ["E7sus"] },
+        { "label": "B", "center": "E", "mode": "minor", "chords": ["Cmaj7", "Esus", "D6/9", "Cmaj7"] },
+        { "label": "C", "center": "E", "mode": "minor", "chords": ["Esus", "Dsus/C", "D", "Am7", "Esus", "E", "Dsus/C", "D/C", "Aadd4", "A7add4", "G", "F"] },
+        { "label": "Coda", "center": "E", "mode": "minor", "chords": ["Esus", "D6/9", "Db7alt", "Cmaj7", "Esus", "D6/9", "Cmaj7"] },
+        { "label": "D", "center": "E", "mode": "minor", "chords": ["Esus", "Dsus/C", "D", "Am7", "Fmaj7", "Esus", "E", "Dsus/C", "D/C", "Aadd4", "A7add4", "G", "F"] },
+        { "label": "E", "center": "E", "mode": "minor", "chords": ["Esus", "Dsus/C", "D", "Fmaj7", "E", "D/C", "Aadd4", "Fmaj7"] },
+        { "label": "F (solo 1)", "center": "E", "mode": "minor", "loop": true, "chords": ["Esus", "Dsus/C", "D", "Am7", "Fmaj7", "E", "D/C", "A7add4", "G", "Fmaj7"] },
+        { "label": "G", "center": "E", "mode": "minor", "chords": ["Esus", "Dsus/C", "D", "Am9", "Fmaj7", "Esus", "E", "Dsus/C", "D/C", "A7add4", "G", "Fmaj7"] }
+      ]
+    },
+    {
+      "title": "Outlier",
+      "composer": "Justin Stanton",
+      "album": "We Like It Here (2014)",
+      "sections": [
+        { "label": "E/H/I/L (riff)", "center": "C", "mode": "minor", "loop": true, "chords": ["C", "Eb2", "Dadd4", "Abmaj7", "Dbmaj7(#11)"] },
+        { "label": "J (Rhodes breakdown)", "center": "F", "mode": "minor", "chords": ["C2/E", "Fm7", "Eb2/G", "Ab", "Eb2/G", "F2", "Em11", "Eb/F", "Ab/F", "Eb/G", "Ab", "B", "Bb"] },
+        { "label": "K", "center": "Eb", "mode": "major", "chords": ["Eb", "Db", "D", "Eb", "Db", "D", "Abadd9", "Gbadd9", "Eb", "Db", "B", "C", "B", "Bb", "Db"] },
+        { "label": "M (solo)", "center": "C", "mode": "minor", "loop": true, "chords": ["C7sus", "Ebadd9", "Dm7", "Eb/Ab", "Db2(#11)", "C7sus", "Ebadd9", "Dm", "Fm/Ab"] },
+        { "label": "N", "center": "C", "mode": "minor", "chords": ["Dm9", "F7sus9", "Ab13", "G13sus", "G13(#9)", "C2/E", "Fm7"] },
+        { "label": "Coda/O", "center": "C", "mode": "minor", "chords": ["C", "Eb2", "D7(#9)", "Abmaj7", "Dbmaj7", "Dm9", "F7sus9", "Ab13", "G13sus", "G13(#9)", "Fmaj9(#11)"] }
+      ]
+    },
+    {
+      "title": "Sleeper",
+      "composer": "Michael Maher",
+      "album": "We Like It Here (2014)",
+      "sections": [
+        { "label": "Intro/A", "center": "C", "mode": "minor", "chords": ["Cm", "Cm11", "Ab/C", "F/C", "Eb2/Ab", "Bb/Eb", "F/G", "Csus"] },
+        { "label": "C", "center": "C", "mode": "minor", "loop": true, "chords": ["F7sus", "F", "Eb", "Bb2", "Ab2", "Fsus"] },
+        { "label": "D/G", "center": "C", "mode": "minor", "chords": ["Ab2", "F2/A", "Fm11", "Fsus/G", "Ab2", "F2/A", "Eb2/Bb", "Bb/Eb", "F/G"] },
+        { "label": "E/F", "center": "C", "mode": "minor", "loop": true, "chords": ["Cm11", "Bb/Eb", "F/G"] },
+        { "label": "H/I (Rhodes breakdown)", "center": "C", "mode": "minor", "loop": true, "chords": ["Csus", "C", "Cm/Eb", "D7", "Dbmaj7", "Csus", "C", "Cm/Eb", "D7", "Abmaj7"] },
+        { "label": "J", "center": "C", "mode": "minor", "chords": ["Csus", "C", "Cm/Eb", "D7", "Abmaj7", "Csus", "C", "Cm/Eb", "Fsus", "Cm/Eb", "D7alt", "Ab6", "F2/A", "Fsus"] },
+        { "label": "K/L", "center": "C", "mode": "minor", "loop": true, "chords": ["Cm/Eb", "F", "Cm/G", "Ab2", "Cm", "F/C", "Cm/Eb", "Fsus9", "Fm11"] },
+        { "label": "M (ending)", "center": "C", "mode": "minor", "chords": ["Ab2", "F2/A", "Am7/D", "Eb/Db", "Cm11", "Bb/Eb", "F/G", "Dbmaj13(b5)", "Csus"] }
+      ]
+    },
+    {
+      "title": "What About Me?",
+      "composer": "Michael League",
+      "album": "We Like It Here (2014)",
+      "sections": [
+        { "label": "A (intro)", "center": "E", "mode": "minor", "chords": ["Gmaj9/B", "Amaj9/C#", "G13sus", "A13sus"] },
+        { "label": "B/D", "center": "E", "mode": "minor", "loop": true, "chords": ["Em7", "Em6", "Em", "A", "E2", "C", "Asus", "Em7", "Em6", "Em", "A", "Fmaj7", "E2", "C", "Asus", "Em7", "Em6", "Em", "A", "E2", "C", "Amaj7", "Asus", "Em7", "Em6", "Em", "A", "Fmaj7", "E2", "C", "Asus"] },
+        { "label": "E (tenor breakdown)", "center": "C", "mode": "major", "chords": ["Cmaj7", "Amaj7", "C#m9", "Cmaj13", "Abmaj7", "Cadd9", "Ebmaj7", "Cmaj7", "Amaj7", "Gmaj7"] },
+        { "label": "F", "center": "E", "mode": "major", "chords": ["Bm11", "Csus9", "Bm11", "Csus9", "Bm11", "Csus9", "B7(#9)", "Csus9", "Dsus9"] },
+        { "label": "G", "center": "E", "mode": "major", "loop": true, "chords": ["Emaj9", "Cmaj9", "Dmaj9", "Am9", "Bm11", "Fmaj7(#11)", "E7(#9)", "C#7(#9)", "Bb13", "G13", "B7(#9)", "Csus9", "Dsus9"] },
+        { "label": "H", "center": "A", "mode": "major", "loop": true, "chords": ["C", "A", "C", "A", "G", "A"] },
+        { "label": "J (backgrounds)", "center": "E", "mode": "major", "loop": true, "chords": ["E2", "C/E", "Asus/E", "E2", "Fmaj7/E", "C/E", "Asus/E", "A/E", "E2"] },
+        { "label": "K", "center": "E", "mode": "minor", "chords": ["Cmaj9", "Em9", "A", "Cmaj9", "Em9", "A", "Cmaj9", "Em9", "Bm11"] }
+      ]
+    }
+  ]
+}

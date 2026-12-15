@@ -1,0 +1,107 @@
+{
+  "style": "fusion",
+  "source": "Russell Ferrante, Music from Yellowjackets 'Time Squared' (full score), chord symbols transcribed by eye from the rendered pages",
+  "notes": "Only passages with written chord symbols (pedal passages voiced without symbols are left out). Repeats written once, consecutive identical chords merged. 'loop' = vamp/solo cycle that returns to its first chord. Claire@18 is left out: it is built on polychords (Cm/Dbm, Em/Fm) the corpus format cannot express. Tonal centers annotated by hand.",
+  "songs": [
+    {
+      "title": "Go-Go",
+      "composer": "Bob Mintzer",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "A (end)", "center": "C", "mode": "minor", "chords": ["Cm11", "Eb2/G", "Bbm11", "G13(#9)", "G+7", "Cm11", "Db2/F", "F2/A", "G2/B", "Bbsus"] },
+        { "label": "B", "center": "Eb", "mode": "major", "loop": true, "chords": ["Eb2sus4", "Db2/C", "Eb2sus4", "Db13"] },
+        { "label": "C (sax solo)", "center": "C", "mode": "minor", "loop": true, "chords": ["C13(#9)", "Ab6/9", "G+7", "C13(#9)", "Eb11", "Db13(#11)"] },
+        { "label": "D", "center": "C", "mode": "minor", "loop": true, "chords": ["Eb2/G", "Abm13", "Bbm11", "Eb2/G", "Abm13", "Bb13(b9)", "Cm11", "F2/A", "Bbm9", "Cm11", "Db11", "Db9"] }
+      ]
+    },
+    {
+      "title": "Monk's Habit",
+      "composer": "Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "Open solo 1", "center": "F", "mode": "major", "loop": true, "chords": ["Bb7sus4", "F7sus4", "Bb7sus4", "F7sus4", "D7sus4", "Bb7sus4", "F7sus4"] },
+        { "label": "Open solo 2", "center": "F", "mode": "major", "loop": true, "chords": ["F7sus4", "C7sus4", "F7sus4", "C7sus4", "A7sus4", "F7sus4", "C7sus4"] }
+      ]
+    },
+    {
+      "title": "Smithtown",
+      "composer": "Jimmy Haslip / Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "B (m11 planing)", "center": "C", "mode": "minor", "chords": ["F#m11/C#", "G#m11", "Em11", "Em11/B", "Cm11"] },
+        { "label": "B (slash chords)", "center": "Db", "mode": "major", "chords": ["Gb/Ab", "Db/Cb", "Gb/Bb", "Db/Ab", "Absus4", "G7(b5)", "Gb6", "Db/F", "E13", "Db/Eb", "Dmaj9", "Db/Ab", "Gb/Bb", "B+", "Cm7", "Ab/Db"] }
+      ]
+    },
+    {
+      "title": "Healing Waters",
+      "composer": "Marcus Baylor / Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "Intro", "center": "E", "mode": "minor", "loop": true, "chords": ["Em11", "G2", "A7sus4"] },
+        { "label": "D (solos, in B)", "center": "B", "mode": "major", "chords": ["C#m11", "E2", "F#sus4", "Bmaj7"] },
+        { "label": "D (solos, in D)", "center": "D", "mode": "major", "chords": ["Em11", "G2", "Asus4", "Dmaj7"] }
+      ]
+    },
+    {
+      "title": "Time Squared",
+      "composer": "Bob Mintzer",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "EWI/keyboard solo", "center": "D", "mode": "minor", "loop": true, "chords": ["Dm7", "Fmaj7/G", "Abmaj7(#11)/G", "Fmaj7/G", "F11/G", "A+7"] },
+        { "label": "Solo on cue", "center": "D", "mode": "minor", "loop": true, "chords": ["Dm11", "Db/D", "C/D", "F2/A", "Gbmaj7/Ab", "Ab13", "Dbmaj9", "C7(#9)", "Dm7", "G13", "Bbmaj7/C", "Eb/F", "Db/F", "Eb11", "Dm7", "C11"] }
+      ]
+    },
+    {
+      "title": "Gabriela Rose",
+      "composer": "Jimmy Haslip / Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "A1", "center": "Db", "mode": "major", "chords": ["Ab2/C", "Ab2/Db", "Gb2", "Ab2", "Db2", "Ebm", "Gb/Bb", "Abm/Cb", "Eb/G", "Fm7", "Gbmaj9", "Bbm9", "Db6", "Ab/Db", "Gm7", "Gbmaj7/Ab", "Gbm13/A"] },
+        { "label": "A2", "center": "Db", "mode": "major", "chords": ["Gb2/Bb", "Db/F", "Dbmaj7/Gb", "Ebmaj7", "Gbmaj7/Ab", "Am9", "Dbmaj7", "Abmaj7(sus4)", "Bbm9", "Db6", "Dbmaj7/C", "Bbm", "Ab2", "Gm7", "Gbmaj7/Ab", "Gbm13/A", "Gb2/Bb", "Db/F", "Dbmaj7/Gb", "Ebmaj7", "Gbmaj7/Ab", "Am9", "Dbmaj7"] },
+        { "label": "B", "center": "Ab", "mode": "major", "chords": ["Db/Eb", "Bbm7", "F2/A", "Abmaj7", "Gb2", "Cb2/Eb", "Cm11", "Db/Cb", "Emaj7/A", "Eb/G", "Gb6/9", "Fm11", "Gb2/Fb", "Absus4/Eb"] },
+        { "label": "C (Eb pedal)", "center": "Eb", "mode": "major", "loop": true, "chords": ["Eb", "Ebmaj7", "Eb7", "Db", "Abmaj7", "Bbmaj7", "Db", "Bbmaj7", "Abmaj7"] }
+      ]
+    },
+    {
+      "title": "Sea Folk",
+      "composer": "Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "A", "center": "C", "mode": "major", "chords": ["F/C", "C", "C/E", "F", "C/E", "Dm7", "Dm7/C", "G/B", "C", "C/A", "Bb", "C/F", "G7"] },
+        { "label": "B", "center": "C", "mode": "major", "chords": ["F", "C/E", "Bb2/D", "C/A", "Bb", "C/A", "F", "C/F", "G7sus4", "G7"] },
+        { "label": "C", "center": "C", "mode": "major", "chords": ["Fm7/C", "C", "C7(b9)/E", "Fm", "C/E", "Dm7(b5)", "C", "G/B", "C", "C/A", "Bb", "F", "C/F", "G7sus4"] },
+        { "label": "D (solos)", "center": "C", "mode": "major", "loop": true, "chords": ["C7", "C/Bb", "C7", "C/E", "F", "C/E", "Ebm6", "Dm7"] },
+        { "label": "E (solos, in C)", "center": "C", "mode": "major", "loop": true, "chords": ["F", "C/E", "Bb2/D", "C/F", "Bb", "F/A", "Bb2/G", "C"] },
+        { "label": "E (solos, in D)", "center": "D", "mode": "major", "chords": ["Bm9", "F#m7", "G", "D/F#", "Em7", "A", "Bm9", "Bm9/A"] }
+      ]
+    },
+    {
+      "title": "V",
+      "composer": "Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "A (G pedal)", "center": "G", "mode": "major", "loop": true, "chords": ["Gmaj7", "Am9/G", "Gmaj7(#11)", "Gm11", "Am9/G", "Cm9/G"] },
+        { "label": "B", "center": "G", "mode": "major", "chords": ["B/C", "Abmaj7", "Am11", "E/F#", "F2", "Dmaj7", "Ebm7", "Ebm7/Ab", "Db13sus4", "Dm11", "G13(#11)", "Ab9", "Dbmaj7", "F#2", "Dmaj7", "Bm7", "Bbmaj7", "Ebmaj7(#11)", "Am7(b5)/D", "D13(b9)"] }
+      ]
+    },
+    {
+      "title": "The Village Gait",
+      "composer": "Bob Mintzer",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "A", "center": "C", "mode": "minor", "chords": ["Cm7", "F13", "Bbm13", "F2/A", "Abm13", "Bb/C", "Eb6/9", "G13(#9)", "Cm9", "F13", "Cm7", "F13", "Bbm13", "F2/A", "Abm13", "Eb2/G", "F#dim"] },
+        { "label": "C", "center": "Eb", "mode": "major", "chords": ["Gm7", "C9", "Fm13", "Fm13/Bb", "Eb6", "D7", "Dmaj7", "Dmaj7/Ab", "E/A", "Ab2/C", "Gbm7(#9)", "Gbm7(#9)/Db", "Dm7", "G13", "Cm13", "Cm13/F", "C/Ab", "Dbm11", "Gbm13", "Gbm13/C", "Fm13", "Em11"] },
+        { "label": "D (solos)", "center": "G", "mode": "minor", "loop": true, "chords": ["Ebmaj9(#11)", "Dm9", "Cm9", "Bbmaj7(#5)", "Bbmaj9", "Gmaj7/A", "A13(#11b9)", "Cmaj7/D", "D7(#9)"] },
+        { "label": "Coda vamp", "center": "C", "mode": "minor", "loop": true, "chords": ["Ebmaj9", "Dm7", "Cm9", "Ebmaj7", "Dm11", "Cm7"] }
+      ]
+    },
+    {
+      "title": "My First Best Friend",
+      "composer": "Russell Ferrante",
+      "album": "Time Squared (2003)",
+      "sections": [
+        { "label": "B (solos)", "center": "F", "mode": "minor", "loop": true, "chords": ["Fm11", "Am11", "C#m11"] }
+      ]
+    }
+  ]
+}

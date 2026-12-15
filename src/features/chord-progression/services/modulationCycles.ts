@@ -1,4 +1,4 @@
-import { noteToSemitone, semitoneToNote, getChordNotes } from '@shared/utils/musicTheory';
+import { noteToSemitone, spellInKey, getChordNotes } from '@shared/utils/musicTheory';
 import { makeChord, contextFor, type KeyContext } from './transformEngine';
 import type { ResolvedChord } from '../types/progression.types';
 
@@ -26,8 +26,7 @@ export interface CycleDef {
 }
 
 function keyName(sem: number, ctx: KeyContext): string {
-  const s = ((sem % 12) + 12) % 12;
-  return semitoneToNote(s, ctx.preferFlat || [1, 3, 6, 8, 10].includes(s));
+  return spellInKey(ctx.key, sem);
 }
 
 function slashChord(upperSem: number, upperQuality: string, bassSem: number, ctx: KeyContext): ResolvedChord {
