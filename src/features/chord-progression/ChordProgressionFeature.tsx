@@ -8,6 +8,7 @@ import ProgressionSettings from './components/ProgressionSettings';
 import ProgressionDisplay from './components/ProgressionDisplay';
 import { useChordProgression } from './hooks/useChordProgression';
 import ModulationCycles from './components/ModulationCycles';
+import RandomProgressionGenerator from './components/RandomProgressionGenerator';
 
 export default function ChordProgressionFeature() {
   const {
@@ -87,6 +88,8 @@ export default function ChordProgressionFeature() {
         onRegenerate={regenerateVariant}
         withExtensions={withExtensions}
       />
+
+      <RandomProgressionGenerator withExtensions={withExtensions} />
 
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', color: '#e6edf3' }}>
         <label>Idea title <input value={projectTitle} onChange={e => setProjectTitle(e.target.value)} /></label>

@@ -1,4 +1,5 @@
 import type { HarmonyStyle, KeyMode, Technique } from '../types/progression.types';
+import { KEYS, SPICE_LEVELS } from './options';
 
 const MODE_OPTIONS: { id: KeyMode; label: string; emoji: string; description: string }[] = [
   { id: 'major',             label: 'Major',          emoji: '☀️',  description: 'Bright, happy — Imaj7–IIm7–V7' },
@@ -11,15 +12,7 @@ const MODE_OPTIONS: { id: KeyMode; label: string; emoji: string; description: st
   { id: 'lydian_dominant',   label: 'Lydian Dom.',    emoji: '🚀',  description: 'Fusion, mysterious — dual-dominant I7 and II7' },
 ];
 
-const KEYS = ['C', 'C#', 'Db', 'D', 'Eb', 'E', 'F', 'F#', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
 const LENGTHS = [2, 3, 4, 5, 6, 8, 12];
-
-const SPICE_LEVELS = [
-  { value: 0, label: 'Skeleton', emoji: '📄' },
-  { value: 1, label: 'Light',    emoji: '🌶' },
-  { value: 2, label: 'Medium',   emoji: '🌶🌶' },
-  { value: 3, label: 'Maximum',  emoji: '🌶🌶🌶' },
-];
 
 const TECHNIQUE_COLORS: Record<Technique, string> = {
   diatonic: '#3b82f6',

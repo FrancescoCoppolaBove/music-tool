@@ -352,11 +352,34 @@ export const MODAL_QUALITY_MAPS: Record<string, Record<string, string>> = {
   lydian_dominant:   LYDIAN_DOM_DIATONIC_QUALITY,
 };
 
-export function degreeToChord(key: string, degree: string, qualityOverride?: string): { root: string; quality: string; symbol: string } {
+const LETTERS = 'CDEFGAB';
+const LETTER_SEMITONE = [0, 2, 4, 5, 7, 9, 11];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+// Grado di default per ogni distanza cromatica dalla tonica (bII, bIII, #IV, bVI, bVII).
+const CHROMATIC_DEGREE = ['I', 'bII', 'II', 'bIII', 'III', 'IV', '#IV', 'V', 'bVI', 'VI', 'bVII', 'VII'];
+
+// Nota del grado scritta con la lettera giusta: il III di E è G#, non Ab; il bVI di
+// Eb minore è Cb, non B. Le doppie alterazioni (Bbb nel bIII di Gb minore) diventano
+// l'enarmonico semplice.
+export function spellDegree(key: string, degree: string): string {
   const keySemitone = noteToSemitone(key);
-  const degreeSemitone = DEGREE_SEMITONE[degree] ?? 0;
-  const preferFlat = notePreferFlat(key) || degreeSemitone >= 6;
-  const root = semitoneToNote(keySemitone + degreeSemitone, preferFlat);
+  const target = (keySemitone + (DEGREE_SEMITONE[degree] ?? 0) + 12) % 12;
+  const steps = ROMAN.indexOf(degree.replace(/^[b#]/, ''));
+  const keyLetter = LETTERS.indexOf(key[0]);
+  if (keySemitone < 0 || steps < 0 || keyLetter < 0) return semitoneToNote(target, notePreferFlat(key));
+  const letter = (keyLetter + steps) % 7;
+  const offset = ((target - LETTER_SEMITONE[letter] + 18) % 12) - 6;
+  if (Math.abs(offset) > 1) return semitoneToNote(target, notePreferFlat(key));
+  return LETTERS[letter] + (offset === 1 ? '#' : offset === -1 ? 'b' : '');
+}
+
+// Come spellDegree, per una nota data in semitoni (accordi cromatici dei trasformatori).
+export function spellInKey(key: string, semitone: number): string {
+  return spellDegree(key, CHROMATIC_DEGREE[(((semitone - noteToSemitone(key)) % 12) + 12) % 12]);
+}
+
+export function degreeToChord(key: string, degree: string, qualityOverride?: string): { root: string; quality: string; symbol: string } {
+  const root = spellDegree(key, degree);
   const quality = qualityOverride ?? MAJOR_DIATONIC_QUALITY[degree] ?? 'maj7';
   return { root, quality, symbol: `${root}${quality === 'maj' ? '' : quality}` };
 }

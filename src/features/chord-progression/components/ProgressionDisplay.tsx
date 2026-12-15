@@ -289,7 +289,7 @@ export default function ProgressionDisplay({ results, selectedId, onSelect, onRe
 
 // ─── Detail panel ─────────────────────────────────────────────────────────────
 
-function ProgressionDetail({ progression, onRegenerate, withExtensions = false }: {
+export function ProgressionDetail({ progression, onRegenerate, withExtensions = false }: {
   progression: GeneratedProgression;
   onRegenerate: (id: string) => void;
   withExtensions?: boolean;

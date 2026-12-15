@@ -18,6 +18,7 @@ npm run lint         # ESLint, zero warnings allowed
 npm test             # all unit tests (guard, theory, transcriber, harmony)
 npm run test:rules   # Firestore rules tests (emulator, needs Java)
 npm run test:account # GDPR export/delete + billing webhook/quotas against the emulators
+npm run corpus:build # regenerate chord-progression/data/corpusTables.ts from scripts/progression-corpus/corpus/*.json (a test fails if it is stale)
 ```
 
 Node 22 (`.nvmrc`; Firebase 12 and firebase-tools require ≥ 20). CI (`.github/workflows/ci.yml`) runs lint, build, `npm test` and the emulator suites on every PR.

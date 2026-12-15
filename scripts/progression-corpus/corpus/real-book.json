@@ -1,0 +1,2716 @@
+{
+ "style": "jazz",
+ "source": "The Real Book (6th ed., C), read by eye: 20 pages sampled evenly + 32 tunes chosen for harmonic coverage (2026-12-14)",
+ "notes": "Repeats written once; N.C. bars dropped; 'loop' = vamp/solo cycle. Broadway Blues (p.60) left out: almost no harmony written. Tonal centers annotated by hand per section. Songs with \"style\" are counted in that style instead of the file's (fusion-leaning tunes from the Real Book).",
+ "songs": [
+  {
+   "title": "Alfie",
+   "composer": "Bacharach",
+   "page": 15,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Cmaj7",
+      "Am7",
+      "Dm7",
+      "G7sus4",
+      "Cmaj7",
+      "Dm7",
+      "Em7",
+      "A7b9",
+      "Dm7",
+      "G7",
+      "Em7",
+      "A7",
+      "Dm7",
+      "Ebdim7",
+      "Dm7",
+      "G7",
+      "G7#5"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Ebdim7",
+      "Bm7",
+      "Em7",
+      "Am7b5/D",
+      "D7sus4",
+      "Bm7",
+      "E7",
+      "Am7",
+      "D7",
+      "Bm7",
+      "Em7",
+      "Am7b5/D",
+      "D7sus4"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Dm7",
+      "G7",
+      "G7#5",
+      "Cmaj7",
+      "Am7",
+      "Dm7",
+      "G7sus4",
+      "F#m7b5",
+      "F7",
+      "Em7",
+      "Am7",
+      "F#m7b5",
+      "F7",
+      "Em7",
+      "Am7",
+      "D7#11",
+      "Dm7",
+      "Ebdim7",
+      "Dm7",
+      "G7",
+      "C7b9",
+      "Dm7b5/C",
+      "C7b9",
+      "Cmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Autumn in New York",
+   "composer": "Duke",
+   "page": 37,
+   "sections": [
+    {
+     "label": "A",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Gm7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "Gm7",
+      "Am7",
+      "D7b9",
+      "Gm7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "Am7b5",
+      "D7"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "Ab",
+     "mode": "major",
+     "chords": [
+      "Gm7",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Db7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Cm7",
+      "G7b9",
+      "Cm7",
+      "Eb7",
+      "Abmaj7",
+      "G7b9",
+      "Cmaj7",
+      "Am7",
+      "D7b5"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Gm7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "Gm7",
+      "Am7",
+      "D7",
+      "Db7"
+     ]
+    },
+    {
+     "label": "C",
+     "center": "F",
+     "mode": "minor",
+     "chords": [
+      "Cm7",
+      "Dm7",
+      "Ebm7",
+      "F7",
+      "Bbm6",
+      "Abm7",
+      "Gb7",
+      "Fm7",
+      "C7#5",
+      "Fm7",
+      "Em7",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "C7#5",
+      "Fm7",
+      "Abm7",
+      "Gm7",
+      "Am7",
+      "Bbm6",
+      "C7b9",
+      "Fm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Come Sunday",
+   "composer": "Ellington",
+   "page": 81,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "F7",
+      "Eb7",
+      "F7",
+      "D7#5",
+      "G7",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Eb/Bb",
+      "Bbdim7",
+      "Bb6"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "D7",
+      "Eb7",
+      "D7",
+      "Gm7",
+      "C7",
+      "F7",
+      "Cm7",
+      "F7",
+      "Ab7",
+      "G7#5",
+      "C7",
+      "F7#5"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dedicated to You",
+   "composer": "Cahn/Chaplin/Zaret",
+   "page": 103,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Bbmaj7",
+      "Eb7",
+      "Bbmaj7",
+      "Dm7",
+      "G7",
+      "Cm7b5",
+      "F7b9",
+      "Bbmaj7",
+      "Am7",
+      "D7",
+      "Gm7",
+      "C7",
+      "Cm7",
+      "F7#5"
+     ]
+    },
+    {
+     "label": "A'",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bb6",
+      "Em7",
+      "A7"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "Dmaj7",
+      "Bm7",
+      "E7",
+      "Em7",
+      "A7",
+      "Dmaj7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "D7b9",
+      "Gm7",
+      "C7",
+      "Cm7/F",
+      "F7#5"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Bbmaj7",
+      "Eb7",
+      "Bbmaj7",
+      "Dm7",
+      "G7",
+      "Cm7b5",
+      "F7b9",
+      "Bbmaj7",
+      "Am7",
+      "D7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bb6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Easter Parade",
+   "composer": "Berlin",
+   "page": 125,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Bbmaj7",
+      "F7",
+      "Bb7",
+      "Ebmaj7",
+      "Cm7",
+      "C#dim7",
+      "Bbmaj7",
+      "F7",
+      "Bbmaj7",
+      "Gm7",
+      "C7",
+      "Cm7",
+      "F7"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Bb9",
+      "Eb6",
+      "Gm7",
+      "C7",
+      "F",
+      "Eb6",
+      "Dm7",
+      "F7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Bbmaj7",
+      "F7",
+      "Bb7",
+      "Ebmaj7",
+      "Cm7",
+      "C#dim7",
+      "Bbmaj7",
+      "F7",
+      "Bbmaj7",
+      "Gm7",
+      "C7",
+      "F7",
+      "Bbmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forest Flower",
+   "composer": "Lloyd",
+   "page": 147,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Amaj7",
+      "Gmaj7",
+      "Cmaj7",
+      "Bbmaj7"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Dbm7",
+      "Dm7b5",
+      "G7b9",
+      "Cmaj7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Cm7",
+      "B7#9",
+      "Bbmaj7"
+     ]
+    },
+    {
+     "label": "C1",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Cm7",
+      "Bb13",
+      "Ebmaj7"
+     ]
+    },
+    {
+     "label": "C2",
+     "center": "Gb",
+     "mode": "major",
+     "chords": [
+      "Bb13",
+      "Ab7#11",
+      "Gbmaj7"
+     ]
+    },
+    {
+     "label": "C3",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Gbm7",
+      "Am7",
+      "Cm7",
+      "Ebm7",
+      "C6/9"
+     ]
+    },
+    {
+     "label": "Vamp",
+     "center": "C",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Cmaj7",
+      "Dm7/G"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Half Nelson",
+   "composer": "Davis",
+   "page": 169,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Cmaj7",
+      "Fm7",
+      "Bb7",
+      "Cmaj7",
+      "Bm7",
+      "Bbm7",
+      "Abmaj7",
+      "Am7",
+      "D7",
+      "Dm7",
+      "G7",
+      "Em7",
+      "Eb7",
+      "Abmaj7",
+      "G7",
+      "Cmaj7",
+      "Fm7",
+      "Bb7",
+      "Cmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I Remember Clifford",
+   "composer": "Golson",
+   "page": 191,
+   "sections": [
+    {
+     "label": "Intro",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Abmaj7",
+      "Bb7",
+      "Bb7/Ab",
+      "G7",
+      "Abdim7",
+      "Cm7",
+      "Bbm7",
+      "Abm7",
+      "Gbm7",
+      "Fm7",
+      "Ab/Bb",
+      "Abm/Bb"
+     ]
+    },
+    {
+     "label": "A",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Ebmaj7",
+      "G7",
+      "Abmaj7",
+      "Adim7",
+      "Bb7(13)",
+      "Bdim7",
+      "Cm7",
+      "Cm7/Bb",
+      "Am7b5",
+      "D7b9",
+      "Gm7",
+      "Gm7/F",
+      "Em7b5",
+      "A7b9",
+      "Fm7",
+      "Bb7(b9)"
+     ]
+    },
+    {
+     "label": "A'",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Am7b5",
+      "D7b9",
+      "Gm7b5",
+      "C7b9",
+      "Fm7",
+      "Bb7#5",
+      "Gm7",
+      "Abmaj7"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Am7b5",
+      "D7b9",
+      "Gm7",
+      "C7b9",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Dm7b5",
+      "G7b9",
+      "Cm7",
+      "Cm7/Bb",
+      "Am7b5",
+      "D7b9",
+      "Gm7",
+      "C7",
+      "Fm7",
+      "Bb7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Inner Urge",
+   "composer": "Henderson",
+   "page": 213,
+   "sections": [
+    {
+     "label": "A",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "F#m7b5",
+      "Fmaj7b5",
+      "Emaj7b5",
+      "Dbmaj7b5",
+      "Emaj7",
+      "Dbmaj7",
+      "Dmaj7",
+      "Bmaj7(#11)",
+      "Cmaj7",
+      "Amaj7",
+      "Bb7",
+      "Gmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelo",
+   "composer": "J.J. Johnson",
+   "page": 235,
+   "sections": [
+    {
+     "label": "Intro",
+     "center": "F",
+     "mode": "minor",
+     "chords": [
+      "Bbm7",
+      "C7b9",
+      "Fm7",
+      "D7#5(#9)",
+      "G7#5",
+      "Abmaj7",
+      "Dbmaj7",
+      "Dm7",
+      "E7sus4/B",
+      "C7#9",
+      "C7b9"
+     ]
+    },
+    {
+     "label": "A",
+     "center": "F",
+     "mode": "minor",
+     "chords": [
+      "Fm",
+      "Bbm7",
+      "Bbm7/Ab",
+      "Gm7b5",
+      "Gm7b5/F",
+      "Edim7",
+      "C7b9",
+      "Fm",
+      "F7/A",
+      "Bbm7",
+      "A7b9",
+      "Abmaj7",
+      "G7#9",
+      "E7#9",
+      "A7b9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lush Life",
+   "composer": "Strayhorn",
+   "page": 257,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "Db6",
+      "Cb7",
+      "Dbmaj7",
+      "Cb7",
+      "Dbmaj7",
+      "Cb7",
+      "Dbmaj7",
+      "Ebm7",
+      "Emaj7",
+      "Gbm7",
+      "Abm7",
+      "D7",
+      "Db6",
+      "D7",
+      "Dbmaj7",
+      "D7(b5)",
+      "Dbmaj7",
+      "Gm7b5",
+      "C7"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "F",
+     "mode": "minor",
+     "chords": [
+      "Fm",
+      "Fm6",
+      "Fm7",
+      "Fm6",
+      "Fm",
+      "Gm7",
+      "Gb7b5",
+      "Fm",
+      "Fm6",
+      "Fm7",
+      "Fm6",
+      "Fm",
+      "Edim7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "Ebm7",
+      "Ab7",
+      "B7b5",
+      "Bb7",
+      "Ebm7",
+      "A7b5",
+      "Ebm7",
+      "Ab7"
+     ]
+    },
+    {
+     "label": "C",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "Db6",
+      "D7",
+      "Db6",
+      "D7",
+      "Db6",
+      "C7b5",
+      "B7",
+      "Emaj7",
+      "Eb7#5",
+      "D7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Moment's Notice",
+   "composer": "Coltrane",
+   "page": 279,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Em7",
+      "A7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abm7",
+      "Db7",
+      "Dm7",
+      "G7",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "Dm7",
+      "G7",
+      "Cm7",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Db7",
+      "Gm7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Eb/Bb",
+      "Fm/Bb",
+      "Gm/Bb",
+      "Fm/Bb",
+      "Eb/Bb",
+      "Fm/Bb",
+      "Gm/Bb",
+      "Fm/Bb",
+      "Eb"
+     ]
+    },
+    {
+     "label": "1st ending",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Db7",
+      "Gm7",
+      "C7",
+      "Abm7",
+      "Db7",
+      "Gbmaj7",
+      "Fm7",
+      "Bb7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Night in Tunisia",
+   "composer": "Gillespie/Paparelli",
+   "page": 301,
+   "sections": [
+    {
+     "label": "A",
+     "center": "D",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Eb7",
+      "Dm",
+      "Eb7",
+      "Dm",
+      "Eb7",
+      "Dm",
+      "Em7b5",
+      "A7b5",
+      "Dm"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "G",
+     "mode": "minor",
+     "chords": [
+      "Am7b5",
+      "D7b9",
+      "Gm6",
+      "D7b9",
+      "Gm6"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Gm7b5",
+      "C7b9",
+      "F6"
+     ]
+    },
+    {
+     "label": "B3",
+     "center": "D",
+     "mode": "minor",
+     "chords": [
+      "Em7b5",
+      "A7b5",
+      "Dm"
+     ]
+    },
+    {
+     "label": "Interlude",
+     "center": "D",
+     "mode": "minor",
+     "chords": [
+      "Em7b5",
+      "Eb7#11",
+      "Dm",
+      "G7#11",
+      "Gm(maj7)",
+      "Gm7",
+      "Gb7#9",
+      "Fmaj7",
+      "Em7b5",
+      "A7b9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pent Up House",
+   "composer": "Rollins",
+   "page": 323,
+   "sections": [
+    {
+     "label": "A",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Am7/D",
+      "D7#5",
+      "Am7/D",
+      "D7#5",
+      "Gmaj7",
+      "Ab7",
+      "Gmaj7",
+      "Dm7/G",
+      "G7#5",
+      "Dm7/G",
+      "G7#5",
+      "Cm7",
+      "F7",
+      "Am7/D",
+      "D7#5",
+      "Am7/D",
+      "D7#5",
+      "Gmaj7",
+      "Ab7",
+      "Gmaj7"
+     ]
+    },
+    {
+     "label": "Solos",
+     "center": "G",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Dm7",
+      "G7",
+      "Cm7",
+      "F7",
+      "Am7",
+      "D7",
+      "Gmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ruby, My Dear",
+   "composer": "Monk",
+   "page": 345,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Fm9",
+      "Bb7(b9)",
+      "Ebmaj7",
+      "Fm7",
+      "F#dim7",
+      "Gm7",
+      "Ab6",
+      "A6"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Gm7",
+      "C7(b9)",
+      "Fmaj7",
+      "Gm7",
+      "Abm7",
+      "Am7"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "Ab",
+     "mode": "major",
+     "chords": [
+      "Bbm7",
+      "Eb7(b9)",
+      "Abmaj7",
+      "Bbm7",
+      "Bm7",
+      "Cm7"
+     ]
+    },
+    {
+     "label": "A4",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Bbm7",
+      "A(add9)",
+      "Bm7",
+      "Bb7b5",
+      "Bb7#5"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "A",
+     "mode": "major",
+     "chords": [
+      "Amaj7",
+      "Bm7",
+      "E7b9",
+      "A6/9",
+      "Bb6",
+      "Bdim7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Some Other Spring",
+   "composer": "Herzog/Kitchings",
+   "page": 367,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Cmaj7",
+      "G7#5",
+      "Em7b5",
+      "A7b9",
+      "Dm7",
+      "Dm7b5",
+      "Ab7",
+      "G7",
+      "C7",
+      "B7#5",
+      "Bb7"
+     ]
+    },
+    {
+     "label": "A1'",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Eb6",
+      "Ebmaj7",
+      "Eb7(#11)",
+      "D7",
+      "Cdim7",
+      "Bb6",
+      "D7/A",
+      "G7#5"
+     ]
+    },
+    {
+     "label": "A2 end",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Eb6",
+      "Gm7",
+      "Fm7",
+      "Bb7b9",
+      "Eb6",
+      "Eb7",
+      "D7"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Bm7",
+      "Bbm7",
+      "Am7",
+      "D7",
+      "Bm7",
+      "Bbdim7",
+      "Am7",
+      "D7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "Em7",
+      "A7#5",
+      "Dmaj7",
+      "C7",
+      "B7",
+      "Bb7",
+      "A7",
+      "D7",
+      "G7#5"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Cmaj7",
+      "G7#5",
+      "Em7b5",
+      "A7b9",
+      "Dm7",
+      "Dm7b5",
+      "Ab7",
+      "G7",
+      "C7",
+      "B7#5",
+      "Bb7",
+      "Am7b5",
+      "Ab7",
+      "C6/G",
+      "D7",
+      "G7",
+      "C6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stuff",
+   "composer": "Davis",
+   "page": 389,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Db7",
+      "D7",
+      "B7",
+      "Bb7",
+      "C7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Three Flowers",
+   "composer": "Tyner",
+   "page": 411,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Ebmaj7",
+      "Db9",
+      "Ebmaj7",
+      "Db9",
+      "Ebmaj7",
+      "Db9"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Am7",
+      "D7",
+      "G/D",
+      "Dm7/G",
+      "G/D",
+      "Dm7/G"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "Eb",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Emaj7",
+      "D9",
+      "Emaj7",
+      "Fm7",
+      "Bb7b9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "We'll Be Together Again",
+   "composer": "Fischer/Laine",
+   "page": 433,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "G7",
+      "C6",
+      "Ab7",
+      "Dm7",
+      "G7",
+      "Am7",
+      "D7#11",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Dm7b5",
+      "Ab7",
+      "G7"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "C",
+     "mode": "minor",
+     "chords": [
+      "Ab7",
+      "G7b9",
+      "Cm6",
+      "Ab7",
+      "G7",
+      "Cm6",
+      "Dm7b5/Ab",
+      "G7",
+      "Cm7b5/Gb",
+      "F7",
+      "Am7b5",
+      "Ab7",
+      "G7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "C6",
+      "Ab7",
+      "Dm7",
+      "G7",
+      "Am7",
+      "D7#11",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Dm7b5",
+      "G7",
+      "C6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "So What",
+   "composer": "Davis",
+   "page": 364,
+   "sections": [
+    {
+     "label": "A",
+     "center": "D",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Em7(add4)",
+      "Dm7(add4)"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Eb",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Fm7(add4)",
+      "Ebm7(add4)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Impressions",
+   "composer": "Coltrane",
+   "page": 205,
+   "sections": [
+    {
+     "label": "AABA",
+     "center": "D",
+     "mode": "minor",
+     "chords": [
+      "Dm7",
+      "Ebm7",
+      "Dm7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Maiden Voyage",
+   "composer": "Hancock",
+   "page": 261,
+   "sections": [
+    {
+     "label": "A",
+     "center": "D",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Am7/D",
+      "Cm7/F",
+      "Am7/D",
+      "Cm7/F",
+      "Bbm7/Eb",
+      "Abm7/Db",
+      "Am7/D",
+      "Cm7/F"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dolphin Dance",
+   "composer": "Hancock",
+   "page": 119,
+   "sections": [
+    {
+     "label": "Intro",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Ebmaj7",
+      "Dbmaj7/Eb",
+      "Ebmaj7",
+      "Dm7b5",
+      "G7"
+     ]
+    },
+    {
+     "label": "A1",
+     "center": "C",
+     "mode": "minor",
+     "chords": [
+      "Cm7",
+      "Ab7b5",
+      "Cm7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Abm7",
+      "Db7"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Fm7",
+      "Bb7",
+      "Cm7",
+      "Cm7/Bb"
+     ]
+    },
+    {
+     "label": "A4",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Dm7/G",
+      "A/G",
+      "G7sus4"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "F7sus4",
+      "F7(b9)",
+      "F7sus4"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Em7",
+      "A7",
+      "Eb7",
+      "Am7",
+      "D7",
+      "Bm7",
+      "E7"
+     ]
+    },
+    {
+     "label": "B3",
+     "center": "E",
+     "mode": "major",
+     "chords": [
+      "Dm7",
+      "C#m7",
+      "F#7",
+      "Dmaj7/E",
+      "Cmaj7/E",
+      "Dmaj7/E",
+      "Cmaj7/E"
+     ]
+    },
+    {
+     "label": "B4",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Dbmaj7/Eb",
+      "Bb7(b9)/Eb",
+      "C7#9/Eb",
+      "Dm7b5",
+      "G7b9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Footprints",
+   "composer": "Shorter",
+   "page": 144,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm7",
+      "Fm7",
+      "Cm7",
+      "F#m7b5",
+      "F7#11",
+      "E7b5(#9)",
+      "A7b5(#9)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Speak No Evil",
+   "composer": "Shorter",
+   "page": 378,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm7",
+      "Dbmaj7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "Bb",
+     "mode": "minor",
+     "chords": [
+      "Cm7",
+      "Dbmaj7",
+      "Ebm7",
+      "Em7",
+      "Cm7",
+      "Dm7",
+      "Bbm7",
+      "A7b5",
+      "Bbm7",
+      "A7b5",
+      "Bbm7"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "C",
+     "mode": "minor",
+     "chords": [
+      "Am7b5",
+      "Ab7",
+      "Gm7",
+      "Gb7b5",
+      "Fm7",
+      "Bb7b5",
+      "D/Eb",
+      "Dbmaj7",
+      "Cm7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fall",
+   "composer": "Shorter",
+   "page": 136,
+   "sections": [
+    {
+     "label": "A",
+     "center": "E",
+     "mode": "minor",
+     "chords": [
+      "F#7add4",
+      "B7b9",
+      "E9sus4",
+      "Ebmaj7b5",
+      "F#7add4",
+      "B7b9",
+      "E9sus4",
+      "Ebmaj7b5",
+      "Dmaj7",
+      "D7b9",
+      "Gm11",
+      "Bm9",
+      "Abmaj7b5",
+      "F#7add4",
+      "B7b9",
+      "Em11",
+      "Am11/B"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "E.S.P.",
+   "composer": "Shorter",
+   "page": 135,
+   "sections": [
+    {
+     "label": "A",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "E7#5(#9)",
+      "Fmaj7",
+      "E7#5(#9)",
+      "Ebmaj7(#11)",
+      "D7#9",
+      "Ebmaj7(#11)",
+      "E7#9",
+      "Fmaj7",
+      "Ebmaj7",
+      "Dm7",
+      "G7",
+      "Gm7",
+      "Gbmaj7(#11)"
+     ]
+    },
+    {
+     "label": "Ending",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Db7(#11)",
+      "Gm7",
+      "Dbm7",
+      "Gb7",
+      "Fmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nefertiti",
+   "composer": "Shorter",
+   "page": 297,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Ab",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Abmaj7(#11)",
+      "Dbmaj7(#11)",
+      "Gm7b5",
+      "C7b9",
+      "Bmaj7",
+      "Bmaj7#11",
+      "Bbm7b5",
+      "Eb7#11",
+      "Emaj7",
+      "Dmaj7/A",
+      "Ab7(#11)",
+      "Eadd9/F#",
+      "E7sus4",
+      "Eb7#11",
+      "Bbm(maj7)",
+      "Eb7#11"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Giant Steps",
+   "composer": "Coltrane",
+   "page": 157,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Eb",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Bmaj7",
+      "D7",
+      "Gmaj7",
+      "Bb7",
+      "Ebmaj7",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Bb7",
+      "Ebmaj7",
+      "F#7",
+      "Bmaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "C#m7",
+      "F#7",
+      "Bmaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "C#m7",
+      "F#7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Countdown",
+   "composer": "Coltrane",
+   "page": 92,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "Em7",
+      "F7",
+      "Bbmaj7",
+      "Db7",
+      "Gbmaj7",
+      "A7(#9)",
+      "Dmaj7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Dm7",
+      "Eb7",
+      "Abmaj7",
+      "B7",
+      "Emaj7",
+      "G7",
+      "Cmaj7"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Cm7",
+      "Db7",
+      "Gbmaj7",
+      "A7",
+      "Dmaj7",
+      "F7",
+      "Bbmaj7"
+     ]
+    },
+    {
+     "label": "A4",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "Em7",
+      "F7",
+      "Bbmaj7",
+      "Eb7(#11)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "500 Miles High",
+   "composer": "Corea/Potter",
+   "page": 141,
+   "sections": [
+    {
+     "label": "A",
+     "center": "E",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Em7",
+      "Gm7",
+      "Bbmaj7",
+      "Bm7b5",
+      "E7#9",
+      "Am7",
+      "F#m7b5",
+      "Fm7",
+      "Cm7(11)",
+      "B7#5(#9)"
+     ]
+    },
+    {
+     "label": "Coda",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm7(11)",
+      "Abmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Crystal Silence",
+   "composer": "Corea",
+   "page": 94,
+   "sections": [
+    {
+     "label": "A",
+     "center": "A",
+     "mode": "minor",
+     "chords": [
+      "Am7",
+      "Em7",
+      "Fmaj7",
+      "Bm7",
+      "Bbmaj7#11",
+      "Am(add9)",
+      "Bm",
+      "C",
+      "D7sus4",
+      "E7#9",
+      "Am(add9)",
+      "Bbmaj7#11"
+     ]
+    },
+    {
+     "label": "A'",
+     "center": "A",
+     "mode": "minor",
+     "chords": [
+      "Dm7",
+      "E7#9",
+      "Dm7",
+      "E7#9",
+      "Fmaj7",
+      "G7sus4",
+      "Am(add9)"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "A",
+     "mode": "minor",
+     "chords": [
+      "Dmaj7",
+      "Am7",
+      "Bbmaj7",
+      "Fm7",
+      "Cmaj7#5",
+      "Gm7",
+      "B7#5",
+      "E7b9"
+     ]
+    },
+    {
+     "label": "Coda",
+     "center": "A",
+     "mode": "minor",
+     "chords": [
+      "Bbmaj7",
+      "Fmaj7/A",
+      "Am(add9)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blue in Green",
+   "composer": "Davis/Evans",
+   "page": 51,
+   "sections": [
+    {
+     "label": "A",
+     "center": "D",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Gm7",
+      "A7#9",
+      "Dm7",
+      "Db7b5",
+      "Cm7",
+      "F7(b9)",
+      "Bbmaj7(#11)",
+      "A7#9",
+      "Dm7",
+      "E7#5(#9)",
+      "Am7"
+     ]
+    },
+    {
+     "label": "Ending",
+     "center": "D",
+     "mode": "minor",
+     "chords": [
+      "Dm7",
+      "Gm7",
+      "A7#9",
+      "Dm6/9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "All the Things You Are",
+   "composer": "Kern",
+   "page": 22,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "Ab",
+     "mode": "major",
+     "chords": [
+      "Fm7",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Dbmaj7"
+     ]
+    },
+    {
+     "label": "A1'",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Dbmaj7",
+      "G7",
+      "Cmaj7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "Eb",
+     "mode": "major",
+     "chords": [
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abmaj7"
+     ]
+    },
+    {
+     "label": "A2'",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Abmaj7",
+      "Am7b5",
+      "D7",
+      "Gmaj7",
+      "E7#9"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "G",
+     "mode": "major",
+     "chords": [
+      "Am7",
+      "D7",
+      "Gmaj7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "E",
+     "mode": "major",
+     "chords": [
+      "F#m7b5",
+      "B7",
+      "Emaj7",
+      "C7#5"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "Ab",
+     "mode": "major",
+     "chords": [
+      "Fm7",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Dbmaj7",
+      "Gb7(13)",
+      "Cm7",
+      "Bdim7",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Gm7b5",
+      "C7b9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Autumn Leaves",
+   "composer": "Kosma",
+   "page": 39,
+   "sections": [
+    {
+     "label": "A",
+     "center": "E",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Cmaj7",
+      "F#m7b5",
+      "B7",
+      "Em"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "E",
+     "mode": "minor",
+     "chords": [
+      "F#m7b5",
+      "B7b9",
+      "Em",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "F#m7b5",
+      "B7b9",
+      "Em7",
+      "A7",
+      "Dm7",
+      "G7",
+      "F#m7b5",
+      "B7b9",
+      "Em"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stella by Starlight",
+   "composer": "Young",
+   "page": 382,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Bb",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Em7b5",
+      "A7b9",
+      "Cm7",
+      "F7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Ab7",
+      "Bbmaj7",
+      "Em7b5",
+      "A7b9",
+      "Dm7",
+      "Bbm7",
+      "Eb7",
+      "Fmaj7",
+      "Em7b5",
+      "A7b9",
+      "Am7b5",
+      "D7b9",
+      "G7#5",
+      "Cm7",
+      "Ab7(#11)",
+      "Bbmaj7",
+      "Em7b5",
+      "A7b9",
+      "Dm7b5",
+      "G7b9",
+      "Cm7b5",
+      "F7b9",
+      "Bbmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Body and Soul",
+   "composer": "Green",
+   "page": 57,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "Ebm7",
+      "Bb7b9",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "Gb7",
+      "Fm7",
+      "Edim7",
+      "Ebm7",
+      "Cm7b5",
+      "F7",
+      "Bbm7",
+      "Ebm7",
+      "Ab7",
+      "Db6",
+      "Bb7b9"
+     ]
+    },
+    {
+     "label": "B1",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "Dmaj7",
+      "Em7",
+      "D/F#",
+      "Gm7",
+      "C7",
+      "F#m7",
+      "Bm7",
+      "Em7",
+      "A7",
+      "Dmaj7"
+     ]
+    },
+    {
+     "label": "B2",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Ebdim7",
+      "Dm7",
+      "G7",
+      "C7",
+      "B7",
+      "Bb7"
+     ]
+    },
+    {
+     "label": "A3",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "Ebm7",
+      "Bb7b9",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "Gb7",
+      "Fm7",
+      "Edim7",
+      "Ebm7",
+      "Cm7b5",
+      "F7",
+      "Bbm7",
+      "Ebm7",
+      "Ab7",
+      "Db6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Solar",
+   "composer": "Davis",
+   "page": 363,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm",
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "Dm7b5",
+      "G7b9"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blue Bossa",
+   "composer": "Dorham",
+   "page": 50,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm",
+      "Fm7",
+      "Bb7",
+      "Dm7b5",
+      "G7#5(#9)",
+      "Cm",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "Dm7b5",
+      "G7#5(#9)"
+     ]
+    },
+    {
+     "label": "Coda",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm",
+      "A7#9",
+      "Dm7b5",
+      "G7#5(#9)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nardis",
+   "composer": "Davis",
+   "page": 296,
+   "sections": [
+    {
+     "label": "A",
+     "center": "E",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Em",
+      "Fmaj7",
+      "B7",
+      "Cmaj7",
+      "Am7",
+      "Fmaj7",
+      "Emaj7",
+      "Em"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "E",
+     "mode": "minor",
+     "chords": [
+      "Am7",
+      "Fmaj7",
+      "Am7",
+      "Fmaj7",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Fmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blues for Alice",
+   "composer": "Parker",
+   "page": 55,
+   "sections": [
+    {
+     "label": "A",
+     "center": "F",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "F6",
+      "Em7",
+      "A7(b9)",
+      "Dm7",
+      "G7",
+      "Cm7",
+      "F7",
+      "Bb7",
+      "Bbm7",
+      "Eb7",
+      "Am7",
+      "D7",
+      "Abm7",
+      "Db7",
+      "Gm7",
+      "C7",
+      "Am7",
+      "Dm7",
+      "Gm7",
+      "C7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mr. P.C.",
+   "composer": "Coltrane",
+   "page": 276,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm",
+      "Fm",
+      "Cm",
+      "Ab7",
+      "G7",
+      "Cm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oleo",
+   "composer": "Rollins",
+   "page": 309,
+   "sections": [
+    {
+     "label": "A",
+     "center": "Bb",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Bb6",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bb6",
+      "G7",
+      "Cm7",
+      "F7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Ebm6",
+      "Dm7",
+      "G7",
+      "Cm7",
+      "F7",
+      "Bb6"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Bb",
+     "mode": "major",
+     "chords": [
+      "D7",
+      "G7",
+      "C7",
+      "F7",
+      "Bb6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Corcovado",
+   "composer": "Jobim",
+   "page": 335,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "D7/A",
+      "Abdim7",
+      "Gm7",
+      "C7",
+      "Fdim7",
+      "Fmaj7",
+      "Fm7",
+      "Bb7",
+      "Em7",
+      "A7#5",
+      "D7",
+      "Dm7",
+      "Abdim7"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "D7/A",
+      "Abdim7",
+      "Gm7",
+      "C7",
+      "Fdim7",
+      "Fmaj7",
+      "Fm7",
+      "Bb7b5",
+      "Em7",
+      "Am7",
+      "Dm7",
+      "G7b9",
+      "Em7",
+      "A7#5",
+      "Dm7",
+      "G7",
+      "C6"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Girl from Ipanema",
+   "composer": "Jobim",
+   "page": 158,
+   "sections": [
+    {
+     "label": "A",
+     "center": "F",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "Fmaj7",
+      "G7",
+      "Gm7",
+      "Gb7b5"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "F",
+     "mode": "major",
+     "chords": [
+      "Gbmaj7",
+      "B7",
+      "F#m7",
+      "D7",
+      "Gm7",
+      "Eb7",
+      "Am7",
+      "D7b9(#11)",
+      "Gm7",
+      "C7b9(#11)",
+      "Fmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Red Clay",
+   "composer": "Hubbard",
+   "style": "fusion",
+   "page": 338,
+   "sections": [
+    {
+     "label": "Intro",
+     "center": "C",
+     "mode": "minor",
+     "chords": [
+      "Cm7",
+      "Ab7",
+      "G7#5",
+      "Cm7"
+     ]
+    },
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm7(11)",
+      "Bbm7(11)",
+      "Db7sus4",
+      "Eb7sus4",
+      "F7sus4",
+      "G7sus4"
+     ]
+    },
+    {
+     "label": "Solos",
+     "center": "C",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Cm7",
+      "Bbm7",
+      "Eb7",
+      "Abmaj7",
+      "Dm7b5",
+      "G7#5"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Butterfly",
+   "composer": "Hancock/Maupin",
+   "style": "fusion",
+   "page": 63,
+   "sections": [
+    {
+     "label": "A",
+     "center": "F",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Fm7",
+      "Am7",
+      "Fm7",
+      "Dm7",
+      "Fm7",
+      "Am7",
+      "Fm7",
+      "Dm7",
+      "Bb7(#11)"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Ab",
+     "mode": "major",
+     "chords": [
+      "Abmaj7/Bb",
+      "Abmaj7#5/Bb",
+      "Abmaj7/Bb",
+      "Bb13",
+      "Bbm7",
+      "Eb7#9",
+      "Ab7sus4"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Some Skunk Funk",
+   "composer": "R. Brecker",
+   "style": "fusion",
+   "page": 370,
+   "sections": [
+    {
+     "label": "Intro/D",
+     "center": "C",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "C7#9",
+      "Db7#9",
+      "D7#9"
+     ]
+    },
+    {
+     "label": "A1",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "G/Db",
+      "Db",
+      "Gb(b9)/Db",
+      "A/Db",
+      "D7#9"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "G/Db",
+      "Eb/Db",
+      "Db",
+      "Eb/Db",
+      "Db",
+      "G/Db",
+      "Eb/Db",
+      "Db"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "Db",
+     "mode": "major",
+     "chords": [
+      "A7/Db",
+      "Db/A",
+      "D7#9",
+      "Eb7#9",
+      "B7#9",
+      "C7#9"
+     ]
+    },
+    {
+     "label": "C",
+     "center": "F",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Fm7",
+      "C/F"
+     ]
+    },
+    {
+     "label": "Solos",
+     "center": "G",
+     "mode": "minor",
+     "loop": true,
+     "chords": [
+      "Gm7",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Black Narcissus",
+   "composer": "Henderson",
+   "page": 47,
+   "sections": [
+    {
+     "label": "A1",
+     "center": "Ab",
+     "mode": "minor",
+     "chords": [
+      "Abm7",
+      "Bbm7/Ab",
+      "Abm7",
+      "Bbm7/Ab",
+      "Abm7",
+      "Bmaj7b5"
+     ]
+    },
+    {
+     "label": "A2",
+     "center": "F#",
+     "mode": "minor",
+     "chords": [
+      "F#m7",
+      "G#m7/F#",
+      "F#m7",
+      "G#m7/F#",
+      "F#m7",
+      "Amaj7b5"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "C",
+     "mode": "major",
+     "chords": [
+      "Ebmaj7b5",
+      "Fmaj7b5",
+      "Bbmaj7b5",
+      "Cmaj7b5",
+      "Ebmaj7b5",
+      "Fmaj7b5",
+      "Bbmaj7b5",
+      "Gmaj7b5",
+      "Abmaj7b5",
+      "Bbmaj7b5",
+      "Cmaj7b5"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bright Size Life",
+   "composer": "Metheny",
+   "style": "fusion",
+   "page": 59,
+   "sections": [
+    {
+     "label": "A",
+     "center": "D",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "G/A",
+      "Gmaj7",
+      "Bbmaj7b5/A",
+      "D",
+      "D/C",
+      "Bbmaj7"
+     ]
+    },
+    {
+     "label": "A end",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "G/A",
+      "G/B",
+      "D"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "G/A",
+      "F/G",
+      "A7/E",
+      "D",
+      "G/A"
+     ]
+    },
+    {
+     "label": "C",
+     "center": "D",
+     "mode": "major",
+     "chords": [
+      "Gmaj7",
+      "Bbmaj7b5/A",
+      "D",
+      "D/C",
+      "A7",
+      "Dmaj7"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sirabhorn",
+   "composer": "Metheny",
+   "style": "fusion",
+   "page": 359,
+   "sections": [
+    {
+     "label": "A",
+     "center": "C",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "C",
+      "Bbm",
+      "Gb",
+      "Em",
+      "B",
+      "G#m7",
+      "E",
+      "Dm",
+      "Gbmaj7",
+      "Fm7",
+      "Gbmaj7",
+      "Fm7",
+      "Dmaj7#11"
+     ]
+    },
+    {
+     "label": "B",
+     "center": "A",
+     "mode": "major",
+     "loop": true,
+     "chords": [
+      "A",
+      "G",
+      "F#m9",
+      "Fmaj7(#11)",
+      "E7sus4"
+     ]
+    }
+   ]
+  }
+ ]
+}
